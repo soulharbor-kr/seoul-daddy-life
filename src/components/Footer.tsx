@@ -13,9 +13,10 @@ export default function Footer() {
           Hong Cheon-pyo
         </div>
 
-        <p className="text-sm text-center md:text-left" style={{ color: '#3e4944' }}>
-          © {currentYear} Hong Cheon-pyo. All rights reserved. Crafted by DieNo
-        </p>
+        <div className="text-sm text-center md:text-left" style={{ color: '#3e4944' }}>
+          <p>© {currentYear} Hong Cheon-pyo. All rights reserved. Crafted by DieNo</p>
+          <p className="mt-1">코사마트 평창점 ☎02-395-4152</p>
+        </div>
 
         <nav className="flex gap-6">
           {[
