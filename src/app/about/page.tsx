@@ -36,7 +36,7 @@ export default function AboutPage() {
           {/* 왼쪽: 이미지 플레이스홀더 */}
           <div className="md:col-span-5">
             <div
-              className="aspect-[4/3] rounded-[14px] overflow-hidden flex items-center justify-center"
+              className="aspect-[3/4] rounded-[14px] overflow-hidden flex items-center justify-center"
               style={{
                 backgroundColor: '#e5f0ec',
                 border: '1px solid rgba(0, 105, 80, 0.1)',
