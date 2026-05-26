@@ -7,10 +7,9 @@ export const metadata: Metadata = {
 
 const TIMELINE = [
   { year: '1955', event: '경기도 가평군 청평면 출생', highlight: false },
-  { year: '1971', event: '상경 및 취업 (봉제공장 등)', highlight: false },
-  { year: '1976', event: '군 입대 (강원도 철원)', highlight: false },
-  { year: '1980', event: '농심 입사 (영업사원)', highlight: false },
-  { year: '1983', event: '새한(유통업체) 이직', highlight: false },
+  { year: '1967', event: '상경 및 덕수중학교 입학', highlight: false },
+  { year: '1973', event: '농심 입사', highlight: false },
+  { year: '1979', event: '새한체인 입사', highlight: false },
   { year: '1990', event: '독립 및 첫 슈퍼마켓 개업', highlight: false },
   { year: '1998', event: '코사마트 가맹점 운영 시작', highlight: false },
   { year: '2005', event: '유니온 슈퍼마켓 브랜드 론칭', highlight: false },
@@ -44,15 +43,11 @@ export default function AboutPage() {
                 boxShadow: '0 10px 30px rgba(0,0,0,0.08)',
               }}
             >
-              <div className="text-center p-8">
-                <div className="text-7xl mb-4">🏪</div>
-                <p className="font-serif text-lg font-semibold" style={{ color: '#006950' }}>
-                  Hong Cheon-pyo
-                </p>
-                <p className="text-sm mt-1" style={{ color: '#3e4944' }}>
-                  골목상권의 혁신가
-                </p>
-              </div>
+              <img
+                src="/hong-chun-pyo.jpg"
+                alt="홍천표"
+                className="w-full h-full object-cover object-top"
+              />
             </div>
           </div>
 
