@@ -7,6 +7,7 @@ export const metadata: Metadata = {
 
 const TIMELINE = [
   { year: '1955', event: '경기도 가평군 청평면 출생', highlight: false },
+  { year: '1967', event: '청평초등학교 졸업', highlight: false },
   { year: '1967', event: '상경 및 덕수중학교 입학', highlight: false },
   { year: '1970', event: '덕수상업고등학교 입학', highlight: false },
   { year: '1973', event: '농심 입사', highlight: false },
@@ -156,8 +157,8 @@ export default function AboutPage() {
           />
 
           <div className="space-y-10 relative z-10">
-            {TIMELINE.map((item) => (
-              <div key={item.year} className="flex flex-col sm:flex-row gap-4 sm:gap-12 group">
+            {TIMELINE.map((item, idx) => (
+              <div key={idx} className="flex flex-col sm:flex-row gap-4 sm:gap-12 group">
                 <div className="sm:w-24 shrink-0 pt-1">
                   <span
                     className="font-serif text-lg font-bold"
