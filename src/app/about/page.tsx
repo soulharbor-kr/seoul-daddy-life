@@ -8,8 +8,8 @@ export const metadata: Metadata = {
 const TIMELINE = [
   { year: '1955', event: '경기도 가평군 청평면 출생', highlight: false },
   { year: '1967', event: '청평초등학교 졸업', highlight: false },
-  { year: '1967', event: '상경 및 덕수중학교 입학', highlight: false },
-  { year: '1970', event: '덕수상업고등학교 입학', highlight: false },
+  { year: '1970', event: '덕수중학교 졸업', highlight: false },
+  { year: '1973', event: '덕수상업고등학교 졸업', highlight: false },
   { year: '1973', event: '농심 입사', highlight: false },
   { year: '1979', event: '새한체인 입사', highlight: false },
   { year: '1990', event: '독립 및 첫 슈퍼마켓 개업', highlight: false },
