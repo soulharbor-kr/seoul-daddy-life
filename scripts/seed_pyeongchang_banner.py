@@ -98,7 +98,7 @@ POST = {
     "tags": ["평창동", "골목상권", "상점가", "온라인전환", "골목상점"],
     "published": True,
     "reading_time": 5,
-    "cover_image": None,
+    "cover_image": "/pyeongchang-banner-2026.jpg",
     "created_at": datetime(2026, 6, 13, 10, 0, tzinfo=KST).isoformat(),
 }
 
