@@ -7,6 +7,7 @@ import rehypeHighlight from 'rehype-highlight';
 import { getPostBySlug, getRelatedPosts } from '@/lib/supabase';
 import { CATEGORIES, Post } from '@/types';
 import PostCard from '@/components/PostCard';
+import AdBanner from '@/components/AdBanner';
 
 export const revalidate = 3600;
 
@@ -131,6 +132,15 @@ export default async function PostPage({ params }: Props) {
             </div>
           </div>
         )}
+
+        {/* ── 광고 ── */}
+        <div className="max-w-[680px] mx-auto mb-12">
+          <AdBanner
+            adSlot={process.env.NEXT_PUBLIC_ADSENSE_SLOT_ARTICLE ?? ''}
+            adFormat="auto"
+            className="py-2"
+          />
+        </div>
 
         {/* ── 구분선 ── */}
         <div
